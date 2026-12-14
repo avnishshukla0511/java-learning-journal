@@ -46,8 +46,3 @@ git config --global --list
 - [ ] Public GitHub repository `java-learning-journal` created.
 - [ ] This README and setup log pushed to GitHub.
 
-## Notes
-
-- Do not publish passwords, access tokens, API keys, identity documents or employer-confidential information.
-- Do not claim a tool version is installed until its command or application confirms it.
-- Day 01 is a setup day. The first five Java programs belong to Day 02 in the career playbook.
