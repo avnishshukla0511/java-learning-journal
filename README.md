@@ -25,7 +25,7 @@ For each topic, I aim to:
 ```text
 java-learning-journal/
 ├── README.md
-├── Day-01-Setup/
+├── Day-01-Setup-Log.md
 ├── Core-Java/
 ├── DSA/
 ├── SQL-MySQL/
@@ -46,3 +46,5 @@ Folders will be added as the corresponding topics are studied and implemented.
 | Date | Focus | Evidence |
 |---|---|---|
 | 14 Dec 2026 | Development environment setup | Initial setup verification and repository creation |
+
+Hope this helps the new learners and guide them through a legit path of becoming Java Full Stack Developer.
