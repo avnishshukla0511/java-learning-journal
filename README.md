@@ -48,10 +48,3 @@ Exact tool versions and setup notes will be recorded as they are verified.
 | Date | Focus | Evidence |
 |---|---|---|
 | 14 Dec 2026 | Development environment setup | Initial setup verification and repository creation |
-
-## Learning principles
-
-- Prefer independent implementation over copying solutions.
-- Keep code, notes and commit history honest and reproducible.
-- Do not publish private credentials, personal identity documents or confidential employer information.
-- Add technologies to the completed-skills list only after being able to demonstrate them.
