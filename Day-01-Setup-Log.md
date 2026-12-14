@@ -24,7 +24,7 @@ My goal was to prepare my Windows development environment so I could start learn
 - Checked my Java environment using `java -version` and `javac -version`.
 - Connected to MySQL Server through MySQL Workbench.
 - Prepared VS Code as my primary code editor.
-- Started setting up my GitHub learning repository.
+- Created my public java-learning-journal repository and pushed the initial README and Day-01 setup log.
 
 ## 4. What I Learned
 
