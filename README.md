@@ -41,8 +41,6 @@ Folders will be added as the corresponding topics are studied and implemented.
 - Git and GitHub
 - MySQL Server and MySQL Workbench
 
-Exact tool versions and setup notes will be recorded as they are verified.
-
 ## Progress log
 
 | Date | Focus | Evidence |
