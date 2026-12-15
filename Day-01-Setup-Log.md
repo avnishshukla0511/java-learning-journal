@@ -13,7 +13,7 @@ My goal was to prepare my Windows development environment so I could start learn
 |---|---|---|
 | Windows 11 | Operating System | Installed |
 | VS Code | Primary Code Editor | Installed |
-| Java JDK | Java Development | 27.0.1.1 |
+| Java JDK | Java Development | Java 25 |
 | Git | Version Control | Git 2.56.0 verified |
 | MySQL Server | Database | MySQL 8.0.46 |
 | MySQL Workbench | Database Management | Connection successful |
