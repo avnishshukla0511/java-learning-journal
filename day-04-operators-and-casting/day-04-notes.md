@@ -62,6 +62,3 @@
 | 2 | Assigning to `double` makes `-7 / 2` decimal division | Java evaluates RHS strictly from operand types; `int / int` truncates toward zero (`-3`), then widens to `-3.0` | What does `double x = -9 / 4;` store? |
 
 ---
-
-## 5. Self-Check Still Pending
-- Rewrite `RegisterCheck.java` once from a blank file without looking at references.
