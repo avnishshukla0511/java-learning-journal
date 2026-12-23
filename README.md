@@ -25,26 +25,8 @@ For each topic, I aim to:
 ```text
 java-learning-journal/
 ├── README.md
-├── Day-01-Setup-Log.md
-├── Core-Java/
-├── DSA/
-├── SQL-MySQL/
-└── Mini-Projects/
-```
-
-Folders will be added as the corresponding topics are studied and implemented.
-
-## Tools
-
-- Visual Studio Code
-- Java Development Kit (JDK)
-- Git and GitHub
-- MySQL Server and MySQL Workbench
-
-## Progress log
-
-| Date | Focus | Evidence |
-|---|---|---|
-| 14 Dec 2026 | Development environment setup | Initial setup verification and repository creation |
-
-Hope this helps the new learners and guide them through a legit path of becoming Java Full Stack Developer.
+├── day-01-environment-setup/
+├── day-02-first-java-program/
+├── day-03-variables-and-data-types/
+├── day-04-operators-and-casting/
+└── day-05-input-validation-and-printf/
