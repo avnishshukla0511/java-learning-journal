@@ -30,3 +30,4 @@ java-learning-journal/
 ├── day-03-variables-and-data-types/
 ├── day-04-operators-and-casting/
 └── day-05-input-validation-and-printf/
+└── day-06-revision/
